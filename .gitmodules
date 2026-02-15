@@ -1,0 +1,3 @@
+[submodule "workspace/skills/gsd/repo"]
+	path = workspace/skills/gsd/repo
+	url = https://github.com/gsd-build/get-shit-done.git
